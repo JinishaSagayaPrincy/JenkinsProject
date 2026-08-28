@@ -1,0 +1,7 @@
+mvn validate
+mvn compile
+mvn install (if not working, then use mvn install -DskipTests)
+mvn verify
+mvn package
+mvn clean
+mvn clean install
